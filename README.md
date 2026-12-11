@@ -7,7 +7,7 @@ Full-stack engineer in Douala, Cameroon. I build web and mobile platforms for lo
 - WhatsApp assistants on the OpenAI API that answer customers and recommend offers
 - Logistics and ERP platforms: [Yemba Express](https://leonelkahameni.com/work/yemba-express) handled 500 to 2,000 parcels a month between China and Cameroon
 
-**Stack:** TypeScript, PHP, Python · Laravel, NestJS, Node.js · Nuxt, Vue, React, React Native · PostgreSQL, Redis · Docker, CI/CD
+**Stack:** TypeScript, Rust, PHP, Python · Laravel, NestJS, Node.js · Nuxt, Vue, React, React Native · PostgreSQL, Redis · Docker, CI/CD
 
 **Work with me:** open to freelance, consulting and full-time roles, remote or on site.
 [Website](https://leonelkahameni.com) · [Book a free call](https://booking.leonelkahameni.com/me/30min) · [LinkedIn](https://www.linkedin.com/in/leonel-gaetan-kahameni-554b41168) · hi@leonelkahameni.com
